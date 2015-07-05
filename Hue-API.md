@@ -46,7 +46,7 @@ At this time the Bridge probably persists (saves) the username and the devicetyp
 
 ## Step 3: Get information about the bridge
 
-To get ALL information about the bridge (including information about all connected devices), the client sends a HTTP GET request to `/api/e7x4kuCaC8h885jo`.
+To get information about the bridge (but NOT about the connected devices), the client sends a HTTP GET request to `/api/e7x4kuCaC8h885jo/config`.
 The bridge responds with:
 
 ```
