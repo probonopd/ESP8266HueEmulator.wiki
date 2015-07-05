@@ -225,7 +225,7 @@ The bridge responds with
             "create date":"2012-10-29T12:00:00"
          },
          "e7x4kuCaC8h885jo":{  
-            "name":"Hue#Simons iPhone",
+            "name":"clientname#devicename",
             "last use date":"2015-07-05T17:04:02",
             "create date":"2015-07-05T16:58:10"
          }
