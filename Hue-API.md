@@ -46,6 +46,7 @@ At this time the Bridge probably persists (saves) the username and the devicetyp
 
 ## Step 3: Get information about the bridge
 
+To get ALL information about the bridge (including information about all connected devices), the client sends a HTTP GET request to `/api/e7x4kuCaC8h885jo`.
 The bridge responds with:
 
 ```
@@ -82,7 +83,7 @@ Note that there are __no__ brackets around this response.
 
 ## Get ALL information about the bridge
 
-To get ALL information about the bridge (including information about all connected devices), the client does a HTTP GET request to `/api/e7x4kuCaC8h885jo`.
+To get ALL information about the bridge (including information about all connected devices), the client sends a HTTP GET request to `/api/e7x4kuCaC8h885jo`.
 
 The bridge responds with
 
