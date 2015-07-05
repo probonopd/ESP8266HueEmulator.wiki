@@ -262,3 +262,5 @@ The bridge responds with
    }
 }
 ```
+
+Note that there are __no__ brackets around this response.
