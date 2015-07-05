@@ -21,7 +21,7 @@ The bridge responds with
 ```
 Note that there __are__ brackets around this response.
 
-However, if the button on the bridge is pressed, then the bridge responds with
+However, if the button on the bridge is pressed (or if the username has been whitelisted before), then the bridge responds with
 ```
 [{"success":{"username":"e7x4kuCaC8h885jo"}}]
 ```
