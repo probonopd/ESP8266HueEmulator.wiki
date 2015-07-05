@@ -17,13 +17,27 @@ with `clientname` = the name of the client app and `devicename` = the name of th
 The bridge responds with
 
 ```
-[{"error":{"address":"","description":"link button not pressed","type":"101"}}]
+[  
+   {  
+      "error":{  
+         "address":"",
+         "description":"link button not pressed",
+         "type":"101"
+      }
+   }
+]
 ```
 Note that there __are__ brackets around this response.
 
 However, if the button on the bridge is pressed (or if the username has been whitelisted before), then the bridge responds with
 ```
-[{"success":{"username":"e7x4kuCaC8h885jo"}}]
+[  
+   {  
+      "success":{  
+         "username":"e7x4kuCaC8h885jo"
+      }
+   }
+]
 ```
 
 Note that there __are__ brackets around this response.
