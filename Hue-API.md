@@ -8,7 +8,7 @@ To discover the bridge, clients can use the mechanisms described in this Wiki un
 
 ## Step 2: Authenticate
 
-The client sends
+The client sends the following HTTP POST data to `/api`:
 ```
 {  "username" : "e7x4kuCaC8h885jo",  "devicetype" : "clientname#devicename"}
 ```
