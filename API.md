@@ -19,10 +19,15 @@ The bridge responds with
 ```
 [{"error":{"address":"","description":"link button not pressed","type":"101"}}]
 ```
+Note that there __are__ brackets around this response.
+
 However, if the button on the bridge is pressed, then the bridge responds with
 ```
 [{"success":{"username":"e7x4kuCaC8h885jo"}}]
 ```
+
+Note that there __are__ brackets around this response.
+
 At this time the Bridge probably persists (saves) the username and the devicetype, and whitelists them. The purpose of this is so that only clients can interact with the bridge which have been authorized by pressing the button on the bridge.
 
 ## Step 3: Get information about the bridge
@@ -58,3 +63,5 @@ The bridge responds with:
    "UTC":"2012-10-29T12:05:00"
 }
 ```
+
+Note that there are __no__ brackets around this response.
